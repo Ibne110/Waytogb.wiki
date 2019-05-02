@@ -1,0 +1,3 @@
+Welcome to the Waytogb [Beautiful Places](https://beautifulplace0.blogspot.com/2019/04/tourism.html) wiki!
+
+`<iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3D2141586182625354%26id%3D2141577985959507&width=500" width="500" height="541" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true" allow="encrypted-media"></iframe>`
